@@ -1,0 +1,9 @@
+studentdata.csv
+data/
+dataset/
+old_dataset/
+trainer/
+constants.py
+venv/
+__pycache__/
+*.py[cod]
